@@ -1,6 +1,6 @@
 # Documentation 
 ## Installation
-Use `pip install glass-ml`.  
+Use `pip install glass-ml` to install the package. Use `import glass` in your code.
 
 ## GlassRegressor 
 ### fit()
