@@ -1,4 +1,3 @@
-# Documentation 
 ## Installation
 Include the contents of the `src` repository into your code for full functionality. 
 
